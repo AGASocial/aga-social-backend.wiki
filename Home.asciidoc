@@ -10,6 +10,8 @@ Correo Personal: vero.ale2001@gmail.com
    
 Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
+• Tecnologías Empleadas
+
 • https://github.com/AGASocial/aga-social-backend/wiki/Objetivos#objetivos--alcance[Objetivos]
 
 • Mejores Prácticas para APIs REST
