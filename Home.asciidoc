@@ -1,0 +1,21 @@
+# Documentación AGA-Social Backend 
+
+Backend para la Gestión de Recursos Digitales de la Empresa AGA Social 
+
+Pasantía realizada por Verónica Ugueto
+
+*Contactos*
+
+Correo Personal: vero.ale2001@gmail.com  
+   
+Correo Institucional: vaugueto.19@est.ucab.edu.ve
+
+• Objetivos
+
+• Mejores Prácticas para APIs REST
+
+• Estructura de Carpetas AGA-Social Backend
+
+• Librerías y sus funciones
+
+• Referencias
