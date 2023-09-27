@@ -5,7 +5,9 @@
 • firebase v.9.17.1
 • firebase-admin v.11.5.0
 • vimeo v.2.3.1
-
+• formidable v.3.5.0
+• fs-extra v.11.1.1
+• multer v.1.4.5-lts.1
 
 ## Documentación
 
@@ -40,5 +42,28 @@
 
 • supertest v.6.3.3
 • jest v.29.3.1
-• v.
-• v.
+• chai-http v.4.4.0
+
+## Manejo de Fechas
+
+• date-fns v.2.30.0
+
+## Autenticación
+
+• @nestjs/jwt v.10.0.2
+• @nestjs/passport v.9.0.3
+• @nestjs/platform-express v.9.0.0
+• cookie-parser v.1.4.6
+• csrf-csrf v.2.2.4
+• express-session v.1.17.3
+• helmet v.6.0.1
+• passport v.0.6.0
+• passport-jwt v.4.0.1
+• passport-local v.1.0.0
+• @nestjs/throttler v.4.0.0
+
+
+
+*Para instalar librerías, usar el comando npm install nombre-de-librería*
+
+*Ejemplo: npm install axios*
