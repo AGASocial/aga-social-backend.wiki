@@ -1,0 +1,48 @@
+# Configuración
+
+1. Crear un archivo en la raíz del proyecto llamado .env
+
+2. Agregar las variables necesarias a dicho archivo, por convención, las variables se deben nombrar en mayúsculas, si tienen más de una palabra en el nombre, separarlas con _ luego del nombre se coloca = y el valor a asignar. 
+
+   GOOGLE_CLIENT_ID=valor de google client id 
+
+3. Configurar el archivo en donde se usarán las variables. Luego de los imports, colocar: dotenv.config()
+
+4. Llamar a las variables en los archivos en los que se van a usar de la siguiente manera: 
+
+    nombreVariable: process.env.NOMBRE_VARIABLE_EN_ARCHIVO_ENV
+
+
+*A continuación, se explica brevemente lo que hace cada grupo de variables en el archivo .env del proyecto:*
+
+## Firebase
+
+Contiene las variables necesarias para la correcta inicialización del servicio Firebase, esto incluye los servicios de Firestore y Datastorage.
+
+## Bcrypt
+
+Contiene el número de veces que se aplica un algoritmo hash a la variable que se desea encriptar.
+
+## JWT
+
+Grupo de variables usadas en la autenticación, aquí se encuentra el secret, el cookie secret, refresh secret, entre otros.
+
+## CSRF Middleware
+
+Variables usadas para el manejo de cookies.
+
+## Throttler
+
+Número de solicitudes máximas a la API en un período corto de tiempo.
+
+## Session
+
+Contiene el tiempo que tienen las cookies antes de expirar la sesión.
+
+## Stripe
+
+Contiene las credenciales necesarias para usar el servicio de pagos Stripe en la API.
+
+## Vimeo
+
+Contiene las credenciales necesarias para usar el servicio de alojamiento de vídeos Vimeo en la API y así permitir la subida de vídeos desde AGA-Social.
