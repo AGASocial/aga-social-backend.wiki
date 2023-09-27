@@ -1,0 +1,44 @@
+## Almacenamiento de Información
+
+• @google-cloud/datastore v.8.0.0
+• @types/firebase v.3.2.1
+• firebase v.9.17.1
+• firebase-admin v.11.5.0
+• vimeo v.2.3.1
+
+
+## Documentación
+
+• @nestjs/swagger v.6.3.0
+• class-validator v.0.14.0
+
+## Pagos
+
+• stripe v.13.4.0
+
+## Hash
+
+• bcrypt v.5.1.0
+
+## Solicitudes HTTP/HTTPS
+
+• axios v.1.4.0
+
+## Generación de IDs
+
+• uuid v.9.0.0
+
+## Personalización de Ebooks en Formato PDF
+• pdf-lib v.1.17.1
+
+## Configuración de Variables de Entorno
+
+• dotenv v.16.3.1
+• @nestjs/config v.2.3.4
+
+## Pruebas
+
+• supertest v.6.3.3
+• jest v.29.3.1
+• v.
+• v.
