@@ -22,4 +22,4 @@ Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Variables-de-Entorno-y-su-Configuraci%C3%B3n[Variables de Entorno y su Configuración]
 
-• Referencias
+• https://github.com/AGASocial/aga-social-backend/wiki/Referencias[Referencias]
