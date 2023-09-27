@@ -1,0 +1,21 @@
+# Directorio src
+
+Es la carpeta principal del proyecto. En ella,se encuentran todas las carpetas, entidades, controladores, servicios y módulos utilizados en el backend.
+
+La mayoría de las carpetas deben su nombre a las entidades/servicios que provee, por ejemplo, la carpeta con toda la información y código referente a ebooks se llama ebooks. Cada subcarpeta de *src* contiene un módulo, servicio y controlador, además de otras carpetas como pueden ser los dto y las entities. Los siguientes directorios forman parte de *src*:
+
+### Directorio ability
+
+### Directorio
+
+### Directorio
+
+### Directorio
+
+### Directorio
+
+### Directorio
+
+### Directorio
+
+### Directorio
