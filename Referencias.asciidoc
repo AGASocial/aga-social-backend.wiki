@@ -1,0 +1,36 @@
+## Mejores Prácticas en APIs REST
+
+Hernández, R (Marzo 6, 2017). Buenas prácticas para el buen diseño de una API RESTful. 
+Consultado el 25 de julio del 2023 de: 
+https://mascandobits.es/programacion/buenas-practicas-para-el-buen-diseno-de-una-api-restful/
+
+Rolfo, M (Agosto 3, 2022). Nest.js: Patrón Arquitectónico, Controladores, Proveedores y Módulos. 
+Consultado el 25 de julio del 2023 de:   
+https://codigoencasa.com/nest-js-patron-arquitectonico-controladores-proveedores-y-modulos/
+
+Matinez, M. (Julio 30, 2019). Algunas buenas prácticas en el desarrollo de API REST con Node.js y NestJS. 
+Consultado el 25 de julio del 2023 de:    
+https://medium.com/@cedillomarcos/algunas-buenas-pr%C3%A1cticas-en-el-desarrollo-de-api-rest-con-nodejs-y-nestjs-97833753c769
+
+## Firebase
+https://firebase.google.com/docs/guides?hl=es-419[Documentacion]
+
+## Postman
+
+https://learning.postman.com/docs/introduction/overview/[Documentacion]
+
+## NestJS
+
+https://docs.nestjs.com/[Documentacion]
+
+## Node.js
+
+https://nodejs.org/en/docs/guides/getting-started-guide[Documentacion]
+
+## Vimeo
+
+https://developer.vimeo.com/api/guides/start[Documentacion]
+
+## Swagger
+
+https://docs.nestjs.com/openapi/introduction[Documentacion]
