@@ -20,6 +20,6 @@ Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Librer%C3%ADas-y-sus-Funciones[Librerías y sus funciones]
 
-• Variables de Entorno y su Configuración
+• https://github.com/AGASocial/aga-social-backend/wiki/Variables-de-Entorno-y-su-Configuraci%C3%B3n[Variables de Entorno y su Configuración]
 
 • Referencias
