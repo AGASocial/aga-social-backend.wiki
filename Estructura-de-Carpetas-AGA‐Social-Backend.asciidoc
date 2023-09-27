@@ -6,15 +6,62 @@ La mayoría de las carpetas deben su nombre a las entidades/servicios que provee
 
 ### Directorio ability
 
-### Directorio
+Contiene archivos auxiliares para el manejo de roles y los permisos que otorgan en la plataforma.
 
-### Directorio
+### Directorio auth
 
-### Directorio
+Contiene archivos relacionados con la autenticación. Tiene dos subcarpetas: dtos, donde se guardan todos los dto utilizados en la autenticación y gestión de usuarios, y strategies, donde se encuentran diversos archivos que manejan la autenticación con JWT. Además, cuenta con el controlador, módulo y servicio auth, encargado principalmente de la gestión de usuarios y la gestión de sesiones en la plataforma.
 
-### Directorio
+### Directorio authorization
 
-### Directorio
+Contiene archivos relacionados con el manejo de roles y permisos en la plataforma. Tiene dos subcarpetas: dto, donde se guardan todos los dto relacionados con roles o manejo de permisos, y la carpeta entities, donde se definen la estructura de datos de enums relacionados a los permisos que posee cada rol. También se encuentran en authorization archivos de guards y decorators para trbaajar con los permisos y roles, además del controlador, servicio y módulo.
+
+### Directorio coupons
+
+Contiene archivos relacionados con la gestión de cupones en la plataforma. Los cupones son creados por los generadores de contenido para ofrecer descuentos en sus productos, y estos descuentos pueden ser porcentuales o nominales. Los cupones se aplican a los recursos digitales de cursos e ebooks. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con el manejo de cupones, y entities, donde se define la estructura de datos de la entidad para los cupones, además del controlador, servicio y módulo.
+
+
+### Directorio courses
+
+Contiene archivos relacionados con la gestión de cursos en la plataforma. Los cursos son ofrecidos por los generadores de contenido y pueden ser comprados por los usuarios con rol de Subscriber (suscriptor). Se estructuran en secciones y en dichas secciones es donde se encuentran los audios, videos e ebooks relacionados al curso. Los cursos son almacenados en Firestore y en Datastorage. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con el manejo de cursos, y entities, donde se define la estructura de datos de la entidad para los cursos, además del controlador, servicio y módulo.
+
+### Directorio ebooks
+
+Contiene archivos relacionados con la gestión de ebooks en la plataforma. Los ebooks son ofrecidos por los generadores de contenido y pueden ser comprados por los usuarios con rol de Subscriber (suscriptor). Los ebooks pueden formar parte de un curso o ser ofertados individualmente. Si un ebook en formato PDF es comprado, se le agrega al final de su contenido un mensaje que contiene la fecha en la que fue comprado , el nombre de usuario y el correo de quién lo compró y que fue comprado a través de la plataforma. Los ebooks son almacenados en Firestore y en Datastorage. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con el manejo de ebooks, y entities, donde se define la estructura de datos de la entidad para los ebooks, además del controlador, servicio y módulo.
+
+### Directorio firebase
+
+Este solo contiene un archivo, firebase.service.ts, en dónde se utilizan las credenciales definidas en el archivo .env para iniciar correctamente el servicio de Firebase, así como definir todas las colecciones usadas por la plataforma y también contiene el manejo de caché para cada colección.
+
+### Directorio media
+
+Contiene archivos relacionados con la gestión de audios y vídeos en la plataforma. Los audios y vídeos son subidos por los usuarios, pueden ser subidos a Datastorage y registrados en Firestore. Para los vídeos, pueden subirse a Vimeo, o registrarse un vídeo ya creado en otra plataforma como Youtube. Los audios solo son subidos a Firestore y Datastorage. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con el manejo de audios y vídeos, y entities, donde se define la estructura de datos de la entidad para los audios y vídeos llamada Media, además del controlador, servicio y módulo.
+
+### Directorio messages
+
+Contiene archivos relacionados con la mensajería en la plataforma y tiene como finalidad facilitar la comunicación entre usuarios. Los mensajes son guardados en Firestore. Los usuarios pueden crear etiquetas personalizadas y agregarlas a sus mensajes. Los mensajes tienen varios estados posibles: leído, no leído, archivado, destacado, borrador, eliminado y se pueden filtrar por dichos estados, así como los que son recibidos, enviados o por las etiquetas que contiene. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con la mensajería, y entities, donde se define la estructura de datos de la entidad para los mensajes, además del controlador, servicio y módulo.
+
+### Directorio models
+
+Contiene un solo archivo llamado config.model.ts. Es usado en el servicio de Firebase para definir una interface para la configuración de las credenciales.
+
+### Directorio postman_docs
+
+Como su nombre indica, contiene las colecciones exportadas desde Postman para probar cada método desarrollado a través de su endpoint respectivo. Cada entidad de la API tiene su propia colección.
+
+### Directorio roles
+
+Contiene archivos relacionados con la gestión de roles en la plataforma. El servicio de esta carpeta es usado de manera auxiliar en authorization. Los roles son registrados en Firestore. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con los roles, y entities, donde se define la estructura de datos de la entidad que representa a los roles, además de un servicio y módulo.
+
+### Directorio sections
+
+Contiene archivos relacionados con la gestión de secciones de cursos en la plataforma. Las secciones son las que contienen los audios, vídeos e ebooks usados en los cursos. Las secciones pueden contener subsecciones, pero las subsecciones no, solo se manejan esos dos niveles. Las secciones son almacenadas en Firestore y en Datastorage. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con el manejo de secciones y subsecciones, y entities, donde se define la estructura de datos de la entidad para las secciones y subsecciones, además del controlador, servicio y módulo.
+
+### Directorio session
+
+Contiene los middlewares (crear cookies, validar cookies y verificar que el usuario esté autenticado) y guards (usados en la gestión de sesiones de usuarios) usados por la plataforma, además de contar con un módulo y un servicio.
+
+
 
 ### Directorio
 
