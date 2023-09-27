@@ -2,13 +2,6 @@
 
 Backend para la Gestión de Recursos Digitales de la Empresa AGA Social 
 
-Pasantía realizada por Verónica Ugueto
-
-*Contactos*
-
-Correo Personal: vero.ale2001@gmail.com  
-   
-Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Tecnolog%C3%ADas-Usadas[Tecnologías Usadas]
 
