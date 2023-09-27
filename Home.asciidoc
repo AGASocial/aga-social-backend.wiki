@@ -16,6 +16,10 @@ Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Mejores-Pr%C3%A1cticas-para-APIs-REST[Mejores Prácticas para APIs REST]
 
+• https://github.com/AGASocial/aga-social-backend/assets/68247014/efa03153-b5ef-4af0-88ab-90fdad6c8d47[Diagrama de Clases]
+
+• https://lucid.app/lucidchart/b2560ec0-9ceb-403f-8fa0-57309e1f7ce1/edit?beaconFlowId=AABD4EE1B856EE04&invitationId=inv_271438ec-b193-4298-8b4b-ae72505785d3&page=HWEp-vi-RSFO#[Diagrama de Clases (Lucidchart)]
+
 • https://github.com/AGASocial/aga-social-backend/wiki/Estructura-de-Carpetas-AGA%E2%80%90Social-Backend[Estructura de Carpetas AGA-Social Backend]
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Librer%C3%ADas-y-sus-Funciones[Librerías y sus funciones]
