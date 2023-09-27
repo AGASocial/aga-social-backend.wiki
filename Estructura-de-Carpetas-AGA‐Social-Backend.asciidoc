@@ -63,6 +63,26 @@ Contiene los middlewares (crear cookies, validar cookies y verificar que el usua
 
 
 
-### Directorio
+### Directorio tags
 
-### Directorio
+Contiene archivos relacionados con la mensajería en la plataforma, específicamente, la gestión de etiquetas creadas por los usuarios para clasificar sus mensajes. Las etiquetas son guardadas en Firestore y se relacionan con el usuario que las creó. Tiene dos subcarpetas: dto, donde se guardan los dto relacionados con las etiquetas de la mensajería, y entities, donde se define la estructura de datos de la entidad para las etiquetas, además del controlador, servicio y módulo.
+
+### Directorio test
+
+Contiene las pruebas end2end de cada método implementado, cada prueba se guarda en una subcarpeta que tiene por nombre el de la entidad/servicio relacionado. Por ejemplo, las pruebas de courses están localizadas en la subcarpeta courses. Se utilizó jest y supertest para construirlas.
+
+### Directorio users
+
+Contiene archivos relacionados con la gestión de usuarios en la plataforma. El servicio de esta carpeta es usado de manera auxiliar en auth. Los usuarios son registrados en Firestore. Tiene una subcarpeta: dto, donde se guardan los dto relacionados con los usuarios, además de un servicio y módulo.
+
+### Directorio utils
+
+Contiene archivos varios, normalmente usados de manera complementaria por distintos servicios de la API. Aquí se alojan las constantes, variables auxiliares de las cookies, entidades y objetos usados para estructurar las consultas a Firestore, el servicio de hash y funciones auxiliares de manejo de tiempo.
+
+### Directorio validations
+
+Contiene un solo archivo llamado validations.controller usado para facilitarle al frontend por medio de un endpoint las validaciones a usar en el registro e inicio de sesión de los usuarios.
+
+### Directorio vimeo
+
+Contiene un solo archivo llamado vimeo.service.ts usado para la configuración de la API de Vimeo para la subida de videos desde AGA-Social a Vimeo.
