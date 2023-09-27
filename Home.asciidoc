@@ -16,7 +16,7 @@ Correo Institucional: vaugueto.19@est.ucab.edu.ve
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Mejores-Pr%C3%A1cticas-para-APIs-REST[Mejores Prácticas para APIs REST]
 
-• Estructura de Carpetas AGA-Social Backend
+• https://github.com/AGASocial/aga-social-backend/wiki/Estructura-de-Carpetas-AGA%E2%80%90Social-Backend[Estructura de Carpetas AGA-Social Backend]
 
 • https://github.com/AGASocial/aga-social-backend/wiki/Librer%C3%ADas-y-sus-Funciones[Librerías y sus funciones]
 
