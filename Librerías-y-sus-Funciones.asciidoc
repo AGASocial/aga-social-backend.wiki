@@ -67,3 +67,7 @@
 *Para instalar librerías, usar el comando npm install nombre-de-librería*
 
 *Ejemplo: npm install axios*
+
+*O, si se desea instalar todas las librerías del archivo package.json, usar:*
+
+*npm install*
